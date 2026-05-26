@@ -1,9 +1,9 @@
-/*#include <iostream>
+#include <iostream>
 using namespace std;
 
 #define MODE 1
 #ifndef MODE
-	#error "Необходимо определить MODE"
+	#error "РќРµРѕР±С…РѕРґРёРјРѕ РѕРїСЂРµРґРµР»РёС‚СЊ MODE"
 #endif
 
 #if MODE == 1
@@ -14,24 +14,23 @@ int add(int a, int b) {
 
 int main() {
 #if MODE == 0
-	cout << "Работаю в режиме тренировки" << endl;
+	cout << "Р Р°Р±РѕС‚Р°СЋ РІ СЂРµР¶РёРјРµ С‚СЂРµРЅРёСЂРѕРІРєРё" << endl;
 
 #elif MODE == 1
-	cout << "Работаю в боевом режиме" << endl;
+	cout << "Р Р°Р±РѕС‚Р°СЋ РІ Р±РѕРµРІРѕРј СЂРµР¶РёРјРµ" << endl;
 
 	int num1, num2;
-	cout << "Введите число 1: ";
+	cout << "Р’РІРµРґРёС‚Рµ С‡РёСЃР»Рѕ 1: ";
 	cin >> num1;
-	cout << "Введите число 2: ";
+	cout << "Р’РІРµРґРёС‚Рµ С‡РёСЃР»Рѕ 2: ";
 	cin >> num2;
 
 	int result = add(num1, num2);
-	cout << "Результат сложения: " << result << endl;
+	cout << "Р РµР·СѓР»СЊС‚Р°С‚ СЃР»РѕР¶РµРЅРёСЏ: " << result << endl;
 
 #else
-	cout << "Неизвестный режим. Завершение работы" << endl;
+	cout << "РќРµРёР·РІРµСЃС‚РЅС‹Р№ СЂРµР¶РёРј. Р—Р°РІРµСЂС€РµРЅРёРµ СЂР°Р±РѕС‚С‹" << endl;
 #endif
 
 	return 0;
 }
-*/
